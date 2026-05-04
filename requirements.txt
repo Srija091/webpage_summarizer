@@ -1,0 +1,12 @@
+# Webpage Summarizer — all free
+# pip install -r requirements.txt
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Local LLM (Ollama must be installed separately)
+ollama>=0.1.8
+
+# Web UI
+streamlit>=1.32.0
